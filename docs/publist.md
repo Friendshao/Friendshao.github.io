@@ -12,7 +12,7 @@ layout: default
 
        <td style="background-color:white; border: none">
          A. <a href="https://friendshao.github.io/docs/publist#papers"><b>Refereed Papers</b></a><br>
-         <small> [a1] <a href="https://friendshao.github.io/docs/publist#regular">Regular</a> (191) </small> <br>
+         <small> [a1] <a href="https://friendshao.github.io/docs/publist#regular">Regular</a> (192) </small> <br>
          <small> [a2] <a href="https://friendshao.github.io/docs/publist#collaboration">Collaboration</a> (204) </small>
        </td>
  
@@ -42,6 +42,13 @@ layout: default
 
 <a name="regular"></a>
 <big>**&nbsp; &nbsp; &#9654; Regular Papers**</big>
+
+0. W.-F. Feng<font color="#5c5c5c"><sup>(#,$\ast$)</sup></font>, 
+Y. Huang, Z. Wang, H. Wang, R.-Y. Guan, Y. Yuan, 
+Y. Wang<font color="#5c5c5c"><sup>($\ast$)</sup></font>, 
+**L. Shao**<font color="#5c5c5c"><sup>($\ast$)</sup></font>, 
+[Gravitational-wave tomography of the Galactic warp with double white
+dwarfs](https://arxiv.org/abs/2612.07661), arXiv:2612.07661
 
 0. B. Liang<font color="#5c5c5c"><sup>(#)</sup></font>, 
 J. Deng<font color="#5c5c5c"><sup>(#)</sup></font>, 
