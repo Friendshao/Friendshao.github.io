@@ -1184,10 +1184,6 @@ Run and Updates to the Gravitational-Wave Transient
 Catalog](https://arxiv.org/abs/2605.27225), *Astrophys. J. Lett.* (accepted),
 arXiv:2605.27225
 
-0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [Updated Upper
-Limits on the Isotropic Gravitational-Wave Background from LIGO, Virgo, and
-KAGRA Data through April 2025](https://arxiv.org/abs/2608.23477), *Phys. Rev. D* (accepted), arXiv:2608.23477
-
 0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [Searches for
    Binary Mergers with Sub-solar Mass Components in Data from the First Part of
 LIGO-Virgo-KAGRA's Fourth Observing Run](https://arxiv.org/abs/2605.05444),
@@ -1205,6 +1201,10 @@ Catalog](https://arxiv.org/abs/2605.27223), *Astrophys. J. Lett.* (accepted), ar
    of General Relativity. II. Parameterized
 Tests](https://arxiv.org/abs/2603.19020), *Astrophys. J. Lett.* (accepted),
 arXiv:2603.19020
+
+0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [Updated Upper
+Limits on the Isotropic Gravitational-Wave Background from LIGO, Virgo, and
+KAGRA Data through April 2025](https://arxiv.org/abs/2608.23477), *Phys. Rev. D* 114 (2026) 124031
 
 0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [Constraints on
 ultralight bosons from merging binary and remnant black holes observed
