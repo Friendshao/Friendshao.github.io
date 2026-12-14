@@ -19,7 +19,7 @@ layout: default
       <td style="background-color:white; border: none">            
          B. <a href="https://friendshao.github.io/docs/publist#books"><b>Books & Chapters</b></a><br>
          <small> [b1] <a href="https://friendshao.github.io/docs/publist#book">Books</a> (1) </small><br>
-         <small> [b2] <a href="https://friendshao.github.io/docs/publist#chapter">Chapters</a> (4) </small>
+         <small> [b2] <a href="https://friendshao.github.io/docs/publist#chapter">Chapters</a> (5) </small>
        </td>
 
        <td style="background-color:white; border: none">            
@@ -2150,6 +2150,13 @@ as a laboratory for strong-field gravity
 tests](https://arxiv.org/abs/2206.15187), *Lect. Notes Phys.* 1017 (2023) 385,
 in *Modified and Quantum Gravity: From theory to Experimental Searches on All
 Scales* (Springer Cham, 2023), p. 385
+
+0. 罗俊<font color="#5c5c5c"><sup>(#)</sup></font>, 安海鹏, 边立功, 蔡荣根, 何建华, M.A.
+Hendry, 洪文聪, 胡彬, 黄发朋, 姜思宇, 李恩坤, 刘玉孝, V. Milyukov, 梅健伟<font
+color="#5c5c5c"><sup>($\ast$)</sup></font>, 皮石, K. Postnov, M. Sasaki, 邵成刚,
+**邵立晶**, 石常富, 孙烁, 王安忠, 王盼盼, 王赛, 王少江, 鲜于中之, 杨桓, 杨涛, 张建东, 赵文, 
+[天琴与基础物理](https://mp.weixin.qq.com/s/jfHbN5x6AdfxB8ZwQdoHlw),
+收编于《天琴空间引力波探测计划科学报告》, 科学出版社 (2026), p. 71
 
 0. **邵立晶**<font color="#5c5c5c"><sup>(#,$\ast$)</sup></font>, 徐睿<font
 color="#5c5c5c"><sup>($\ast$)</sup></font>,
