@@ -42,8 +42,9 @@ tr:nth-child(odd) {
 | **TIME** | **MEMBERSHIP** |
 | 2014-present | SKA Pulsar and Gravitational Wave Science Working Groups |
 | 2018-present | KAGRA Scientific Collaboration |
-| 2018-present | International Astronomical Union, Individual Member |
+| 2026-present | International Society on General Relativity and Gravitation |
 | 2018-present | Gravitation and Relativistic Astrophysics, Chinese Physical Society |
+| 2018-present | International Astronomical Union, Individual Member |
 | 2020-present | Chinese Astronomical Society |
 | 2020-present | Beijing Astronomical Society |
 | 2021-present | Chinese Institute of Electronics |
