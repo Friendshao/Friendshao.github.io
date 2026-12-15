@@ -106,7 +106,7 @@ grand *Beauty*, as well as a bit of stubbornness/persistence.
 | 7. 超出狭义相对论的理论与实验探索 | 作业（下）；截止时间：Dec 22, 2026 |
 | 8. 广义相对论简介 |  | 
 | <font color="green"><i>期末答疑</i></font> | |
-| <font color="blue"><b>期末考试（开卷）</b></font> | 12月22日·随堂考 |
+| <font color="blue"><b>期末考试（开卷）</b></font> | 12月22日·随堂考 18:40-20:30PM<br>**理教203**：学号 $<2500011715$（共85人）<br>**理教408**：学号 $>2500011715$（共70人） |
 
 <p></p>
 

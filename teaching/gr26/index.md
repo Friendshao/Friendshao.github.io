@@ -92,7 +92,7 @@ advanced undergraduates) with *Science & Engineering* background.
 | 8. 引力波简介 | HW5 (ddl: ) |
 | 9. 超出广义相对论* | *不属于考试范围* |
 | *期末答疑* | |
-| **期末考试（开卷）** | |
+| **期末考试（开卷）** | 2027年1月7日·18:30-20:30PM |
 
 <p></p>
 
