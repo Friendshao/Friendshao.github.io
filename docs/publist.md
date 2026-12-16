@@ -13,7 +13,7 @@ layout: default
        <td style="background-color:white; border: none">
          A. <a href="https://friendshao.github.io/docs/publist#papers"><b>Refereed Papers</b></a><br>
          <small> [a1] <a href="https://friendshao.github.io/docs/publist#regular">Regular</a> (193) </small> <br>
-         <small> [a2] <a href="https://friendshao.github.io/docs/publist#collaboration">Collaboration</a> (204) </small>
+         <small> [a2] <a href="https://friendshao.github.io/docs/publist#collaboration">Collaboration</a> (208) </small>
        </td>
  
       <td style="background-color:white; border: none">            
@@ -99,11 +99,6 @@ color="#5c5c5c"><sup>($\ast$)</sup></font>, [First Constraint on Axion-Photon
 Coupling $g_\gamma$ from Neutron Star
 Observations](https://arxiv.org/abs/2506.07546), arXiv:2506.07546
 
-0. H. Guo<font color="#5c5c5c"><sup>(#)</sup></font>, Y.S. Myung, **L. Shao**,
-[Extremal Scalarization of Charged Black Holes: Miransky Scaling across
-Reissner-Nordström Extremality](https://arxiv.org/abs/2609.20040),
-*Phys. Rev. D* (accepted), arXiv:2609.20040
-
 0. Z. Hu<font color="#5c5c5c"><sup>(#)</sup></font>, **L. Shao**<font
 color="#5c5c5c"><sup>($\ast$)</sup></font>, [Probing an Intermediate-Mass Black
 Hole Companion of Sagittarius A* with Pulsar
@@ -114,6 +109,11 @@ Dong, H.-T. Wang, Y.-M. Hu, **L. Shao**<font
 color="#5c5c5c"><sup>($\ast$)</sup></font>, [Cracking Gravitational Wave
 Multiple Ringdown Modes in Space](https://arxiv.org/abs/2604.20914), *Sci.
 China Phys. Mech. Astron.* (accepted), arXiv:2604.20914
+
+0. H. Guo<font color="#5c5c5c"><sup>(#)</sup></font>, Y.S. Myung, **L. Shao**,
+[Extremal Scalarization of Charged Black Holes: Miransky Scaling across
+Reissner-Nordström Extremality](https://arxiv.org/abs/2609.20040),
+*Phys. Rev. D* 114 (2026) L121503
 
 0. Z. Hu<font color="#5c5c5c"><sup>(#)</sup></font>, **L. Shao**<font
 color="#5c5c5c"><sup>($\ast$)</sup></font>, [Granular mass perturbations on the
@@ -1139,6 +1139,22 @@ nucleon](https://arxiv.org/abs/0812.3294), *Phys. Lett. B* 671 (2009) 30
 
 <a name="collaboration"></a>
 <big>**&nbsp; &nbsp; &#9654; Collaboration Papers**</big>
+
+0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [GWTC-6.0:
+Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing
+Run](https://arxiv.org/abs/2612.23563), arXiv:2612.23563
+
+0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [Open Data from
+LIGO, Virgo, and KAGRA through the End of the Fourth Observing
+Run](https://arxiv.org/abs/2612.24172), arXiv:2612.24172
+
+0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [GWTC-6.0:
+Population Properties of Merging Compact
+Binaries](https://arxiv.org/abs/2612.23189), arXiv:2612.23189
+
+0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [GWTC-6:
+Constraints on the Cosmic Expansion Rate and Modified Gravitational-Wave
+Propagation](https://arxiv.org/abs/2612.23218), arXiv:2612.23218
 
 0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [Search for Compact
 Binary Coalescences with Sub-solar Mass Components in Data from the Second Part
