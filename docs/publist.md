@@ -13,7 +13,7 @@ layout: default
        <td style="background-color:white; border: none">
          A. <a href="https://friendshao.github.io/docs/publist#papers"><b>Refereed Papers</b></a><br>
          <small> [a1] <a href="https://friendshao.github.io/docs/publist#regular">Regular</a> (193) </small> <br>
-         <small> [a2] <a href="https://friendshao.github.io/docs/publist#collaboration">Collaboration</a> (208) </small>
+         <small> [a2] <a href="https://friendshao.github.io/docs/publist#collaboration">Collaboration</a> (210) </small>
        </td>
  
       <td style="background-color:white; border: none">            
@@ -1140,6 +1140,16 @@ nucleon](https://arxiv.org/abs/0812.3294), *Phys. Lett. B* 671 (2009) 30
 <a name="collaboration"></a>
 <big>**&nbsp; &nbsp; &#9654; Collaboration Papers**</big>
 
+
+0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [GWTC-6.0: An
+   Introduction to Version 6.0 of the Gravitational-Wave Transient
+Catalog](https://arxiv.org/abs/2612.29073), arXiv:2612.29073
+
+0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [GWTC-6.0: Methods
+   for Identifying and Characterizing Gravitational-wave
+Transients](https://arxiv.org/abs/2612.29074), arXiv:2612.29074
+
+
 0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [GWTC-6.0:
 Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing
 Run](https://arxiv.org/abs/2612.23563), arXiv:2612.23563
@@ -2222,7 +2232,7 @@ I* (2026), p. 171
 Liu, **L. Shao**, J. Ye, Z. Wang<font
 color="#5c5c5c"><sup>($\ast$)</sup></font>, [Probing RLVR training instability
 through the lens of objective-level hacking](https://arxiv.org/abs/2602.01103),
-ICML (2026)
+ICML 2026, in *Proceedings of Machine Learning Research* 306 (2026) 25788
 
 0. **L. Shao**<font color="#5c5c5c"><sup>(#,$\ast$)</sup></font>, Z. Hu,
 [Fundamental Physics with Pulsars around Sagittarius A*](https://arxiv.org/abs/2508.09931),
