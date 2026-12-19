@@ -65,28 +65,6 @@ center supermassive black hole with two
 pulsars](http://arxiv.org/abs/2408.00245), *Phys. Rev. Lett.* 133 (2024) 231402
 <span class="__dimensions_badge_embed__" data-doi="10.1103/PhysRevLett.133.231402" data-style="small_rectangle"></span>
 
-0. D. Liang<font color="#5c5c5c"><sup>(#)</sup></font>, R. Xu<font
-color="#5c5c5c"><sup>($\ast$)</sup></font>, Z.-F. Mai, **L.  Shao**<font
-color="#5c5c5c"><sup>($\ast$)</sup></font>, [Probing vector hair of black holes
-with extreme mass ratio inspirals](https://arxiv.org/abs/2212.09346), *Phys.
-Rev. D* 107 (2023) 044053
-<span class="__dimensions_badge_embed__" data-doi="10.1103/PhysRevD.107.044053" data-style="small_rectangle"></span>
-
-0. R. Xu<font color="#5c5c5c"><sup>(#,$\ast$)</sup></font>, D. Liang, **L.
-Shao**<font color="#5c5c5c"><sup>($\ast$)</sup></font>, [Static spherical vacuum
-solutions in the bumblebee gravity model](https://arxiv.org/abs/2209.02209), *Phys. Rev. D* 107 (2023) 024011
-<span class="__dimensions_badge_embed__" data-doi="10.1103/PhysRevD.107.024011" data-style="small_rectangle"></span>
-
-0. **L. Shao**<font color="#5c5c5c"><sup>(#,$\ast$)</sup></font>, K. Yagi<font
-color="#5c5c5c"><sup>(#)</sup></font>, [Neutron stars as extreme laboratories
-for gravity tests](https://arxiv.org/abs/2209.03351), *Sci. Bull.* 67 (2022) 1946
-<span class="__dimensions_badge_embed__" data-doi="10.1016/j.scib.2022.09.018" data-style="small_rectangle"></span>
-
-0. **L. Shao**<font color="#5c5c5c"><sup>(#,$\ast$)</sup></font>, [Combined
-search for anisotropic birefringence in the gravitational-wave transient
-catalog GWTC-1](https://arxiv.org/abs/2002.01185), *Phys. Rev. D* 101 (2020) 104019
-<span class="__dimensions_badge_embed__" data-doi="10.1103/PhysRevD.101.104019" data-style="small_rectangle"></span>
-
 0. **L. Shao**<font color="#5c5c5c"><sup>(#,$\ast$)</sup></font>, N. Wex,
 M. Kramer, [Testing the universality of free fall towards dark matter with
 radio pulsars](https://arxiv.org/abs/1805.08408), *Phys. Rev. Lett.* 120 (2018) 241104
@@ -120,6 +98,31 @@ Lorentz invariance violation of gravity from solitary
 pulsars](https://arxiv.org/abs/1307.2552), *Class. Quantum Grav.* 30 (2013)
 165019
 <span class="__dimensions_badge_embed__" data-doi="10.1088/0264-9381/30/16/165019" data-style="small_rectangle"></span>
+{: reversed="reversed"}
+
+<!-- 
+
+0. D. Liang<font color="#5c5c5c"><sup>(#)</sup></font>, R. Xu<font
+color="#5c5c5c"><sup>($\ast$)</sup></font>, Z.-F. Mai, **L.  Shao**<font
+color="#5c5c5c"><sup>($\ast$)</sup></font>, [Probing vector hair of black holes
+with extreme mass ratio inspirals](https://arxiv.org/abs/2212.09346), *Phys.
+Rev. D* 107 (2023) 044053
+<span class="__dimensions_badge_embed__" data-doi="10.1103/PhysRevD.107.044053" data-style="small_rectangle"></span>
+
+0. R. Xu<font color="#5c5c5c"><sup>(#,$\ast$)</sup></font>, D. Liang, **L.
+Shao**<font color="#5c5c5c"><sup>($\ast$)</sup></font>, [Static spherical vacuum
+solutions in the bumblebee gravity model](https://arxiv.org/abs/2209.02209), *Phys. Rev. D* 107 (2023) 024011
+<span class="__dimensions_badge_embed__" data-doi="10.1103/PhysRevD.107.024011" data-style="small_rectangle"></span>
+
+0. **L. Shao**<font color="#5c5c5c"><sup>(#,$\ast$)</sup></font>, K. Yagi<font
+color="#5c5c5c"><sup>(#)</sup></font>, [Neutron stars as extreme laboratories
+for gravity tests](https://arxiv.org/abs/2209.03351), *Sci. Bull.* 67 (2022) 1946
+<span class="__dimensions_badge_embed__" data-doi="10.1016/j.scib.2022.09.018" data-style="small_rectangle"></span>
+
+0. **L. Shao**<font color="#5c5c5c"><sup>(#,$\ast$)</sup></font>, [Combined
+search for anisotropic birefringence in the gravitational-wave transient
+catalog GWTC-1](https://arxiv.org/abs/2002.01185), *Phys. Rev. D* 101 (2020) 104019
+<span class="__dimensions_badge_embed__" data-doi="10.1103/PhysRevD.101.104019" data-style="small_rectangle"></span>
 
 0. **L. Shao**<font color="#5c5c5c"><sup>(#,$\ast$)</sup></font>, N.  Wex<font
 color="#5c5c5c"><sup>($\ast$)</sup></font>, [New tests of local Lorentz
@@ -133,9 +136,6 @@ Ma<font color="#5c5c5c"><sup>($\ast$)</sup></font>, [Lorentz violation from
 cosmological objects with very high energy photon
 emissions](https://arxiv.org/abs/0911.2276), *Astropart. Phys.* 33 (2010) 312
 <span class="__dimensions_badge_embed__" data-doi="10.1016/j.astropartphys.2010.03.003" data-style="small_rectangle"></span> 
-{: reversed="reversed"}
-
-<!-- 
 
 0. Z.-F. Mai<font color="#5c5c5c"><sup>(#,$\ast$)</sup></font>, R. Xu<font
 color="#5c5c5c"><sup>($\ast$)</sup></font>, D. Liang, **L. Shao**, [Extended
