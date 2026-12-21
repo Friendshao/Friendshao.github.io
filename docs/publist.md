@@ -102,13 +102,14 @@ Observations](https://arxiv.org/abs/2506.07546), arXiv:2506.07546
 0. Z. Hu<font color="#5c5c5c"><sup>(#)</sup></font>, **L. Shao**<font
 color="#5c5c5c"><sup>($\ast$)</sup></font>, [Probing an Intermediate-Mass Black
 Hole Companion of Sagittarius A* with Pulsar
-Timing](http://arxiv.org/abs/2607.24201), *Sci.  China Phys. Mech. Astron.* (accepted), arXiv:2607.24201
+Timing](http://arxiv.org/abs/2607.24201), *Sci.  China Phys. Mech. Astron.* 70
+(2027) 239511
 
 0. Z. Wang<font color="#5c5c5c"><sup>(#)</sup></font>, H. Wang, Y. Yang, Y.
 Dong, H.-T. Wang, Y.-M. Hu, **L. Shao**<font
 color="#5c5c5c"><sup>($\ast$)</sup></font>, [Cracking Gravitational Wave
 Multiple Ringdown Modes in Space](https://arxiv.org/abs/2604.20914), *Sci.
-China Phys. Mech. Astron.* (accepted), arXiv:2604.20914
+China Phys. Mech. Astron.* 70 (2027) 229511
 
 0. H. Guo<font color="#5c5c5c"><sup>(#)</sup></font>, Y.S. Myung, **L. Shao**,
 [Extremal Scalarization of Charged Black Holes: Miransky Scaling across
