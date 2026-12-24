@@ -51,8 +51,8 @@ tr:nth-child(odd) {
 
 ### **Recent Courses**
 
-| [TM-2027S](tm27) | **Theoretical Mechanics**<br>**理论力学** |  周三5-6节 & 周五1-2节(单)；地点待定<br><small>**习题课**：周五1-2节(双) |
-| [SR-2027S](sr27) | **Special Relativity & Spacetime**<br>**狭义相对论与时空观** | 周二10-11节；地点待定 | 
+| [TM-2027S](tm27) | **Theoretical Mechanics**<br>**理论力学** |  周三5-6节 & 周五1-2节(单)；理教309<br><small>**习题课**：周五1-2节(双) |
+| [SR-2027S](sr27) | **Special Relativity & Spacetime**<br>**狭义相对论与时空观** | 周二10-11节；理教107 | 
 | [CED-2027F](ced27) | **Electrodynamics**<br>**电动力学** |  暂时不能给你明确答复<br><small>**习题课**：待定 |
 | [GRA-2027F](gr27) | **General Relativity & Astrophysics**<br>**广义相对论与天体物理** | 某天10-11节；地点待定 |
 
