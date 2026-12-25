@@ -45,13 +45,13 @@ layout: default
 
 0. Z. Wang<font color="#5c5c5c"><sup>(#,$\ast$)</sup></font>, J. Zhao, **L.
    Shao**<font color="#5c5c5c"><sup>($\ast$)</sup></font>, [Weighing Models
-with Gravitational Waves under Prior Uncertainty](http://arxiv.org/abs/TBA),
-arXiv:TBA
+with Gravitational Waves under Prior Uncertainty](http://arxiv.org/abs/2612.40906),
+arXiv:2612.40906
 
 0. Z. Wang<font color="#5c5c5c"><sup>(#,$\ast$)</sup></font>, J. Zhao, **L.
    Shao**<font color="#5c5c5c"><sup>($\ast$)</sup></font>, [Fractional Bayes
-Factor in Gravitational-Wave Model Comparisons](http://arxiv.org/abs/TBA),
-arXiv:TBA
+Factor in Gravitational-Wave Model Comparisons](http://arxiv.org/abs/2612.40905),
+arXiv:2612.40905
 
 0. H. Guo<font color="#5c5c5c"><sup>(#,$\ast$)</sup></font>, D. Liang, **L.
 Shao**, [First-order self-force scalar-body interaction in the Kerr extreme mass
