@@ -97,7 +97,7 @@ advanced undergraduates) with *Science & Engineering* background.
 <p></p>
 
 
-<## 学生对课程的总体评价
+## 学生对课程的总体评价
 
 <div style="display: flex; justify-content: center;">
 <img src="gr26_score.png" width="880">
