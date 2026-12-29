@@ -20,11 +20,11 @@ tr:nth-child(odd) {
 }
 </style>
 
-<!-- <h2>
+<h2>
 <font color="red">
 *** Notice: links are not maintained after the end of course! 
 </font>
-</h2> -->
+</h2>
 
 # <b>Special Relativity & Spacetime</b>
 ## <b>狭义相对论与时空观</b>
@@ -111,11 +111,11 @@ grand *Beauty*, as well as a bit of stubbornness/persistence.
 <p></p>
 
 
-<!-- ## 学生对课程的总体评价
+## 学生对课程的总体评价
 
 <div style="display: flex; justify-content: center;">
-<img src="gr21_score.png" width="880">
-</div> -->
+<img src="sr26_score.png" width="880">
+</div>
 
 <script type="text/x-mathjax-config">
   MathJax.Hub.Config({
