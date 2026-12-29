@@ -54,7 +54,7 @@ layout: default
 **Working**
 
 - [PKU](http://www.pku.edu.cn/)
-  ([BBS](http://bbs.pku.edu.cn/),
+  ([BBS](https://bbs.pku.edu.cn/home),
    [BY](http://162.105.209.64/benyan),
    [cls](https://course.pku.edu.cn), 
    [Dean](https://dean.pku.edu.cn/service/web/courseSearch.php),
