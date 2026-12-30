@@ -1194,10 +1194,6 @@ Population Properties of Merging Compact
 Objects](https://arxiv.org/abs/2605.27226), arXiv:2605.27226
 
 0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [GWTC-4.0: Tests of
-General Relativity. III. Tests of the
-Remnants](https://arxiv.org/abs/2603.19021), arXiv:2603.19021
-
-0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [GWTC-4.0: Tests of
 General Relativity. I. Overview and General
 Tests](https://arxiv.org/abs/2603.19019), arXiv:2603.19019
 
@@ -1210,6 +1206,10 @@ Run](https://arxiv.org/abs/2603.14168), arXiv:2603.14168
 continuous gravitational-wave signals from unknown neutron stars in binary
 systems in the first part of the fourth LIGO-Virgo-KAGRA observing
 run](https://arxiv.org/abs/2511.16863), arXiv:2511.16863
+
+0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [GWTC-4.0: Tests of
+General Relativity. III. Tests of the
+Remnants](https://arxiv.org/abs/2603.19021), *Astrophys. J. Lett.* (accepted), arXiv:2603.19021
 
 0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [Open Data from
 LIGO, Virgo, and KAGRA through the Second Part of the Fourth Observing
@@ -1240,8 +1240,7 @@ Catalog](https://arxiv.org/abs/2605.27223), *Astrophys. J. Lett.* (accepted), ar
 
 0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [GWTC-4.0: Tests
    of General Relativity. II. Parameterized
-Tests](https://arxiv.org/abs/2603.19020), *Astrophys. J. Lett.* (accepted),
-arXiv:2603.19020
+Tests](https://arxiv.org/abs/2603.19020), *Astrophys. J. Lett.* 1013 (2026) L30
 
 0. A.G. Abac, *et al.* (LIGO / Virgo / KAGRA Collaboration), [Updated Upper
 Limits on the Isotropic Gravitational-Wave Background from LIGO, Virgo, and
