@@ -12,7 +12,7 @@ layout: default
 
        <td style="background-color:white; border: none">
          A. <a href="https://friendshao.github.io/docs/publist#papers"><b>Refereed Papers</b></a><br>
-         <small> [a1] <a href="https://friendshao.github.io/docs/publist#regular">Regular</a> (195) </small> <br>
+         <small> [a1] <a href="https://friendshao.github.io/docs/publist#regular">Regular</a> (196) </small> <br>
          <small> [a2] <a href="https://friendshao.github.io/docs/publist#collaboration">Collaboration</a> (211) </small>
        </td>
  
@@ -42,6 +42,12 @@ layout: default
 
 <a name="regular"></a>
 <big>**&nbsp; &nbsp; &#9654; Regular Papers**</big>
+
+0. C. Yu<font color="#5c5c5c"><sup>(#)</sup></font>, S. Kazempour<font
+   color="#5c5c5c"><sup>($\ast$)</sup></font>, S. Sun<font
+color="#5c5c5c"><sup>($\ast$)</sup></font>, Z. He, H. Wang, **L. Shao**,
+[Gravitational Wave Echoes from Dyonic Black Holes in Non-Linear
+Electrodynamics](https://arxiv.org/abs/2612.50791), arXiv:2612.50791
 
 0. Z. Wang<font color="#5c5c5c"><sup>(#,$\ast$)</sup></font>, J. Zhao, **L.
    Shao**<font color="#5c5c5c"><sup>($\ast$)</sup></font>, [Weighing Models
